@@ -1,6 +1,6 @@
 # StatPro
 
-**Citation:** Elazab, A. (2026). *StatPro: Statistical workflow for agricultural and biological data*.
+
 
 StatPro is a Tkinter-based statistical workflow for agricultural and biological data. It includes data editing, assumption screening, transformations, one-way and factorial analyses, rank-based methods, ART, fixed-effect and mixed-model inference, CR2/HTZ cluster-robust inference, post-hoc comparisons, compact-letter displays, figures and Excel exports.
 
@@ -8,7 +8,7 @@ StatPro is a Tkinter-based statistical workflow for agricultural and biological 
 
 If you use StatPro in academic work, please cite:
 
-> Elazab, A. (2026). StatPro: A Tkinter-based statistical analysis toolkit for agricultural and biological experimental data. [Software]. https://github.com/elazabemah-commits/StatPro
+> Elazab, A. (2026). StatPro: A Tkinter-based statistical analysis toolkit for agricultural and biological experimental data (Version 2.0.2) [Computer software]. GitHub. https://github.com/elazabemah-commits/StatPro
 
 ## Installation
 
