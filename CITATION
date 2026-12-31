@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+type: software
+title: "StatPro: A Tkinter-Based Statistical Analysis Toolkit for Agricultural and Biological Experimental Data"
+version: "2.0.2"
+date-released: "2026-12-22"
+authors:
+  - family-names: "Elazab"
+    given-names: "Abdelhalim Khaled"
+    affiliation: "University of Concepción"
+url: "https://github.com/elazabemah-commits/StatPro"
